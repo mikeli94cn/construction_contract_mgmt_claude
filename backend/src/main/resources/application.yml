@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: ccm
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3366/ccm?useSSL=false&allowPublicKeyRetrieval=true}
+    username: ${DB_USER:ccm}
+    password: ${DB_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+ccm:
+  security:
+    # Base64-encoded HMAC secret, at least 32 bytes. Must be supplied via environment.
+    jwt-secret: ${JWT_SECRET}
+    access-token-minutes: 30
+  bootstrap-admin:
+    # Optional: creates an ADMIN user on first startup if no users exist.
+    username: ${ADMIN_USERNAME:}
+    password: ${ADMIN_PASSWORD:}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
