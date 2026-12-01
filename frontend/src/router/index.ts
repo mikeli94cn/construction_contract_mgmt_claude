@@ -13,6 +13,8 @@ const router = createRouter({
         { path: '', component: () => import('../views/HomeView.vue') },
         { path: 'projects', component: () => import('../views/ProjectsView.vue') },
         { path: 'projects/:id(\\d+)', component: () => import('../views/ProjectDetailView.vue') },
+        { path: 'partners', component: () => import('../views/PartnersView.vue') },
+        { path: 'partners/:id(\\d+)', component: () => import('../views/PartnerDetailView.vue') },
         { path: 'users', component: () => import('../views/UsersView.vue'), meta: { roles: ['ADMIN'] } }
       ]
     }

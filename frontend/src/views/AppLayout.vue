@@ -18,6 +18,7 @@ function logout() {
       <el-menu router :default-active="$route.path">
         <el-menu-item index="/">Home</el-menu-item>
         <el-menu-item index="/projects">Projects</el-menu-item>
+        <el-menu-item index="/partners">Partners</el-menu-item>
         <el-menu-item v-if="auth.hasRole('ADMIN')" index="/users">Users</el-menu-item>
       </el-menu>
     </el-aside>
