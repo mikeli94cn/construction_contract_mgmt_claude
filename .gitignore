@@ -29,3 +29,7 @@ frontend/dist/
 hs_err_pid*
 replay_pid*
 
+
+e2e/node_modules/
+e2e/test-results/
+e2e/playwright-report/
